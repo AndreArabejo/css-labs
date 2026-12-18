@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+}
+
+p {
+    font-size: 1.125rem;
+    color: red;
+}
+
+h1 {
+    font-size: 2.25rem;
+    color: navy;
+}
+
+a {
+    background: coral;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.intro {
+    font-size: 1.5rem;
+    color: green;
+}
+
+.card {
+    background: lightyellow;
+    padding: 48px;
+    border: 2px solid black;
+    margin: 80px;
+    width: 300px;
+}
+
+span {
+    background: pink;
+    width: 300px;
+    padding: 8px;
+    display: inline-block;
+}
+
+.special {
+    border: solid blue;
+}
+
+
+
